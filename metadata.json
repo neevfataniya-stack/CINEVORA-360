@@ -1,0 +1,6 @@
+{
+  "name": "CINEVORA 360",
+  "description": "CINEVORA 360 — Smart Movie & Theatre Booking System across Surat, Ahmedabad, Vadodara, and Rajkot. Your Movie. Your Seat. Your Experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
